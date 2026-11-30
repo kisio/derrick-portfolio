@@ -6,7 +6,15 @@
 <style>
 :root{--bg:#06090f;--surface:#0f1520;--ink:#f2f5fa;--muted:#9aa6b2;--accent:#5eead4;--accent2:#818cf8;--line:#1a2332}
 *{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:'Work Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 80% 10%,rgba(94,234,212,.12),transparent),radial-gradient(50% 40% at 10% 90%,rgba(129,140,248,.1),transparent);pointer-events:none;z-index:0}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 80% 10%,rgba(94,234,212,.15),transparent),radial-gradient(50% 40% at 10% 90%,rgba(129,140,248,.12),transparent);pointer-events:none;z-index:0}
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:10;transition:width .1s}
+nav{backdrop-filter:blur(12px);background:rgba(6,9,15,.6);border:1px solid var(--line);border-radius:999px;padding:.75rem 1.5rem;position:sticky;top:1rem}
+.card{position:relative;overflow:hidden}.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(94,234,212,.08),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}.card:hover::after{opacity:1}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.25rem 0;margin:3rem 0;white-space:nowrap}
+.marquee span{display:inline-block;font-family:'Sora',sans-serif;font-size:2rem;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--line);margin:0 2rem;animation:scroll 24s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.shimmer{background:linear-gradient(90deg,var(--ink),var(--accent),var(--ink));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 4s linear infinite}
+@keyframes shim{to{background-position:200% center}}
 .wrap{max-width:1100px;margin:0 auto;padding:4rem 1.5rem;position:relative;z-index:1}
 nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:4rem}
 .logo{font-family:'Sora',sans-serif;font-weight:800;letter-spacing:-.02em}
@@ -42,13 +50,15 @@ section{margin:5rem 0}h2{font-family:'Sora',sans-serif;font-size:clamp(1.6rem,3v
 @media(max-width:760px){.hero{grid-template-columns:1fr}.timeline .item{grid-template-columns:1fr}.imgwrap{text-align:center}}
 </style></head><body><div class="wrap">
 <nav><div class="logo">DK.</div><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<div id="progress"></div>
 <section class="hero fade"><div>
-<h1>Building <span class="grad">intelligent systems</span> that ship.</h1>
+<h1>Building <span class="grad shimmer">intelligent systems</span> that ship.</h1>
 <p class="role">Lead Software Engineer · AI Platforms &amp; Full-Stack Systems · Nairobi, Kenya</p>
 <p>5+ years designing enterprise software, cloud-native systems and AI-powered learning applications across Next.js, Python, .NET and Angular. I lead teams, architect RAG pipelines, and ship production platforms used by fintech, aviation and education.</p>
 <div style="margin-top:1.5rem"><a class="cta" href="mailto:derrickkisio@gmail.com">Hire me</a><a class="cta ghost" href="https://github.com/kisio" target="_blank" rel="noopener">GitHub</a></div>
 <div class="chips"><span class="chip">Agentic AI</span><span class="chip">RAG</span><span class="chip">Next.js</span><span class="chip">FastAPI</span><span class="chip">.NET</span><span class="chip">AWS</span><span class="chip">PostgreSQL</span><span class="chip">Docker/K8s</span></div>
 </div><div class="imgwrap"><img class="avatar" src="profile.jpeg" alt="Derrick Kisio portrait"></div></section>
+<div class="marquee"><span>AGENTS · RAG · NEXT.JS · FASTAPI · .NET · AWS · POSTGRESQL · DOCKER · KUBERNETES · </span><span>AGENTS · RAG · NEXT.JS · FASTAPI · .NET · AWS · POSTGRESQL · DOCKER · KUBERNETES · </span></div>
 <section><h2>Impact</h2><div class="stats">
 <div class="stat fade" style="animation-delay:.1s"><div class="n">5+</div><div class="l">Years shipping production software</div></div>
 <div class="stat fade" style="animation-delay:.2s"><div class="n">KES 300M+</div><div class="l">Fintech portfolio served</div></div>
@@ -76,4 +86,8 @@ section{margin:5rem 0}h2{font-family:'Sora',sans-serif;font-size:clamp(1.6rem,3v
 <div><a class="cta" href="mailto:derrickkisio@gmail.com">derrickkisio@gmail.com</a><a class="cta ghost" href="https://github.com/kisio" target="_blank" rel="noopener">GitHub</a><a class="cta ghost" href="https://www.linkedin.com/in/derrick-selempo-kisio" target="_blank" rel="noopener">LinkedIn</a></div>
 <p style="color:var(--muted);font-size:.85rem;margin-top:2rem">+254 714 415 938 · Nairobi, Kenya</p>
 </section>
-</div></body></html>
+</div><script>
+const p=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const h=document.documentElement;const sc=h.scrollTop/(h.scrollHeight-h.clientHeight);p.style.width=(sc*100)+'%';});
+document.querySelectorAll('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');});});
+</script></body></html>
