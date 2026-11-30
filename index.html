@@ -1,19 +1,47 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Derrick Kisio - Portfolio</title>
-<style>body{font-family:system-ui;margin:0;padding:2rem;max-width:900px;margin:auto;color:#222}h1{margin-bottom:.2rem}h2{border-bottom:1px solid #ddd;padding-bottom:.3rem;margin-top:2rem}.item{margin-bottom:1rem}.meta{color:#666;font-size:.9rem}</style>
-</head><body>
-<img src="profile.jpeg" alt="Derrick Kisio" width="160" style="border-radius:50%;float:right;margin-left:1rem"><h1>Derrick Kisio</h1><p class="meta">Lead Software Engineer | AI Platforms & Full-Stack Systems — Nairobi, Kenya</p>
-<p>Lead Software Engineer with 5+ years designing enterprise software, cloud-native systems and AI-powered learning apps. Expertise in Next.js, Python, .NET, Angular, agentic AI, RAG, PostgreSQL, AWS.</p>
-<h2>Contact</h2><p>+254 714 415 938 · derrickkisio@gmail.com · GitHub: kisio · LinkedIn: derrick-selempo-kisio</p>
-<h2>Experience</h2>
-<div class="item"><strong>Lead Software Engineer — CrosstiesAI</strong> <span class="meta">(Aug 2026 – Present)</span><br>Agentic AI learning platform: interactive reading, contextual Q&A, personalized learning. RAG retrieval, Next.js/TypeScript, FastAPI, avatar/voice, AWS.</div>
-<div class="item"><strong>Senior Software Engineer — Favitech Solutions</strong> <span class="meta">(Jan 2026 – Jul 2026)</span><br>Fintech platform (KES 300M+ portfolio, ~KES 8M daily disbursements). API rate limiting, microservices, DigitalOcean, Odoo integrations, security/RBAC.</div>
-<div class="item"><strong>Software Engineer — Seabury Solutions (via Softclans)</strong> <span class="meta">(Sep 2023 – Dec 2025)</span><br>.NET services, Docker/Kubernetes, aviation compliance workflows, 3 Civil Aviation Authorities.</div>
-<div class="item"><strong>Software Engineer — Softclans Technologies</strong> <span class="meta">(Jul 2023 – Dec 2025)</span><br>Full-stack aviation compliance, .NET/Angular, DevExpress/DevExtreme reporting.</div>
-<div class="item"><strong>Full-Stack Developer (Freelance) — Upwork</strong> <span class="meta">(Nov 2020 – Mar 2022)</span><br>Custom web apps and workflow automation for international clients.</div>
-<h2>Projects</h2>
-<div class="item"><strong>Agentic AI Learning Platform</strong> — Next.js, FastAPI, RAG, vector search, PostgreSQL, AWS.</div>
-<div class="item"><strong>Financial Disbursement Platform</strong> — high-concurrency fintech, API governance, cloud, Odoo.</div>
-<div class="item"><strong>Enterprise Aviation Compliance Suite</strong> — regulatory workflows, reporting, RBAC, containers.</div>
-<h2>Education</h2><p>BSc Information Technology — Machakos University, 2021. Certificate in Software Engineering (DevOps) — Moringa School, 2025. Azure Developer Associate (in progress).</p>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Derrick Kisio — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f14;--surface:#121821;--ink:#e8ecf2;--muted:#9aa6b2;--accent:#5eead4;--line:#1f2937}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:'Work Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:3rem 1.5rem}
+header{display:flex;gap:2rem;align-items:center;margin-bottom:3rem;flex-wrap:wrap}
+img.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+h1{font-family:'Sora',sans-serif;font-size:clamp(2rem,5vw,3.2rem);margin:0;letter-spacing:-.02em}
+.role{color:var(--muted);margin:.25rem 0 1rem}
+.links a{color:var(--accent);text-decoration:none;margin-right:1rem;font-weight:500}
+.links a:hover{text-decoration:underline}
+section{margin:2.5rem 0}h2{font-family:'Sora',sans-serif;font-size:1.4rem;margin:0 0 1rem;color:var(--accent)}
+.item{margin-bottom:1.25rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}.item:last-child{border:none}
+.item strong{display:block}meta{color:var(--muted);font-size:.9rem}
+.fade{opacity:0;transform:translateY(12px);animation:fade .6s ease forwards}
+@keyframes fade{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;animation:none}}
+@media(max-width:600px){header{flex-direction:column;text-align:center}}
+</style></head><body><div class="wrap">
+<header class="fade"><img class="avatar" src="profile.jpeg" alt="Derrick Kisio portrait"><div>
+<h1>Derrick Kisio</h1><p class="role">Lead Software Engineer · AI Platforms &amp; Full-Stack Systems · Nairobi, Kenya</p>
+<p>Lead Software Engineer with 5+ years designing enterprise software, cloud-native systems and AI-powered learning apps across Next.js, Python, .NET, Angular, RAG and AWS.</p>
+<div class="links">
+<a href="https://github.com/kisio" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/derrick-selempo-kisio" target="_blank" rel="noopener">LinkedIn</a>
+<a href="mailto:derrickkisio@gmail.com">Email</a>
+</div></div></header>
+<section class="fade" style="animation-delay:.1s"><h2>Experience</h2>
+<div class="item"><strong>Lead Software Engineer — CrosstiesAI</strong><span class="meta">Aug 2026 – Present</span><br>Agentic AI learning platform: interactive reading, contextual Q&amp;A, personalized learning. RAG retrieval, Next.js/TypeScript, FastAPI, avatar/voice, AWS.</div>
+<div class="item"><strong>Senior Software Engineer — Favitech Solutions</strong><span class="meta">Jan 2026 – Jul 2026</span><br>Fintech platform (KES 300M+ portfolio, ~KES 8M daily disbursements). API rate limiting, microservices, DigitalOcean, Odoo integrations, security/RBAC.</div>
+<div class="item"><strong>Software Engineer — Seabury Solutions (via Softclans)</strong><span class="meta">Sep 2023 – Dec 2025</span><br>.NET services, Docker/Kubernetes, aviation compliance workflows, 3 Civil Aviation Authorities.</div>
+<div class="item"><strong>Software Engineer — Softclans Technologies</strong><span class="meta">Jul 2023 – Dec 2025</span><br>Full-stack aviation compliance, .NET/Angular, DevExpress/DevExtreme reporting.</div>
+<div class="item"><strong>Full-Stack Developer (Freelance) — Upwork</strong><span class="meta">Nov 2020 – Mar 2022</span><br>Custom web apps and workflow automation for international clients.</div>
+</section>
+<section class="fade" style="animation-delay:.2s"><h2>Projects</h2>
+<div class="item"><strong>Agentic AI Learning Platform</strong>Next.js, FastAPI, RAG, vector search, PostgreSQL, AWS.</div>
+<div class="item"><strong>Financial Disbursement Platform</strong>High-concurrency fintech, API governance, cloud, Odoo.</div>
+<div class="item"><strong>Enterprise Aviation Compliance Suite</strong>Regulatory workflows, reporting, RBAC, containers.</div>
+</section>
+<section class="fade" style="animation-delay:.3s"><h2>Education</h2>
+<p>BSc Information Technology — Machakos University, 2021. Certificate in Software Engineering (DevOps) — Moringa School, 2025. Azure Developer Associate (in progress).</p>
+</section>
+</div></body></html>
