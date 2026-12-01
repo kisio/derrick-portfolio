@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#06090f;--surface:#0f1520;--ink:#f2f5fa;--muted:#9aa6b2;--accent:#ffffff;--accent2:#b3b3b3;--line:#1a2332}
+:root{--bg:#0b1220;--surface:#131c2e;--ink:#f5f7fb;--muted:#a7b0bf;--accent:#7dd3fc;--accent2:#a78bfa;--line:#1f2a3d;--bg2:#111a2b;--bg3:#0e1624}
 *{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:'Work Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 80% 10%,rgba(255,255,255,.06),transparent),radial-gradient(50% 40% at 10% 90%,rgba(255,255,255,.04),transparent);pointer-events:none;z-index:0}
 #progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:10;transition:width .1s}
@@ -49,25 +49,25 @@ section{margin:5rem 0;scroll-margin-top:5rem}h2{font-family:'Sora',sans-serif;fo
 </style></head><body><div class="wrap">
 <nav><div class="logo">Derrick Kisio.</div><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
 <div id="progress"></div>
-<section class="hero fade"><div>
+<section class="hero fade" style="background:linear-gradient(180deg,var(--bg),var(--bg2))"><div>
 <h1>Building <span class="grad shimmer">intelligent systems</span> that ship.</h1>
 <p class="role">Lead Software Engineer · AI Platforms &amp; Full-Stack Systems · Nairobi, Kenya</p>
 <p>5+ years designing enterprise software, cloud-native systems and AI-powered learning applications across Next.js, Python, .NET and Angular. I lead teams, architect RAG pipelines, and ship production platforms used by fintech, aviation and education.</p>
 <div style="margin-top:1.5rem"><a class="cta" href="mailto:derrickkisio@gmail.com">Hire me</a><a class="cta ghost" href="https://github.com/kisio" target="_blank" rel="noopener">GitHub</a></div>
 <div class="chips"><span class="chip">Agentic AI</span><span class="chip">RAG</span><span class="chip">Next.js</span><span class="chip">FastAPI</span><span class="chip">.NET</span><span class="chip">AWS</span><span class="chip">PostgreSQL</span><span class="chip">Docker/K8s</span></div>
 </div><div class="imgwrap"><img class="avatar" src="profile.jpeg" alt="Derrick Kisio portrait"></div></section>
-<section><h2>Impact</h2><div class="stats">
+<section style="background:var(--bg2);padding:2rem;border-radius:16px"><h2>Impact</h2><div class="stats">
 <div class="stat fade" style="animation-delay:.1s"><div class="n">5+</div><div class="l">Years shipping production software</div></div>
 <div class="stat fade" style="animation-delay:.2s"><div class="n">KES 300M+</div><div class="l">Fintech portfolio served</div></div>
 <div class="stat fade" style="animation-delay:.3s"><div class="n">3</div><div class="l">Civil Aviation Authorities supported</div></div>
 <div class="stat fade" style="animation-delay:.4s"><div class="n">~KES 8M</div><div class="l">Daily disbursements handled</div></div>
 </div></section>
-<section id="work"><h2>Selected Work</h2><div class="grid">
+<section id="work" style="background:var(--bg3);padding:2rem;border-radius:16px"><h2>Selected Work</h2><div class="grid">
 <div class="card fade" style="animation-delay:.1s"><h3>Agentic AI Learning Platform</h3><p>Interactive reading, contextual Q&A and personalized learning. RAG-based retrieval via document ingestion, embeddings and vector search over PostgreSQL; interactive avatar experiences with rigging, 3D interaction and voice; AWS containerized deployment with CI/CD.</p><span class="meta">Next.js · FastAPI · RAG · Vector search · PostgreSQL · AWS</span></div>
 <div class="card fade" style="animation-delay:.2s"><h3>Financial Disbursement Platform</h3><p>High-throughput fintech with API rate limiting, load balancing and resilient microservices. DigitalOcean infrastructure, Odoo financial integrations, RBAC, encryption and audit logging for a KES 300M+ portfolio.</p><span class="meta">Microservices · DigitalOcean · Odoo · Security · CI/CD</span></div>
 <div class="card fade" style="animation-delay:.3s"><h3>Enterprise Aviation Compliance Suite</h3><p>Full-stack regulatory workflow modernization for aircraft certification across 3 Civil Aviation Authorities. Organization licensing, audits and reporting, DevExpress/DevExtreme dashboards, Docker/Kubernetes CI/CD.</p><span class="meta">.NET · Angular · Docker · Kubernetes · DevExpress</span></div>
 </div></section>
-<section id="experience"><h2>Experience</h2><div class="timeline">
+<section id="experience" style="background:var(--bg2);padding:2rem;border-radius:16px"><h2>Experience</h2><div class="timeline">
 <div class="item fade"><div class="when">Aug 2026 – Present</div><div><h3>Lead Software Engineer · CrosstiesAI</h3><p>Agentic AI learning platform: interactive reading, contextual Q&A, personalized learning. RAG retrieval, Next.js/TypeScript, FastAPI, avatar/voice, AWS infrastructure and CI/CD.</p></div></div>
 <div class="item fade"><div class="when">Jan 2026 – Jul 2026</div><div><h3>Senior Software Engineer · Favitech Solutions</h3><p>Fintech platform (KES 300M+ portfolio, ~KES 8M daily). API rate limiting, microservices, DigitalOcean, Odoo integrations, security and RBAC.</p></div></div>
 <div class="item fade"><div class="when">Sep 2023 – Dec 2025</div><div><h3>Software Engineer · Seabury Solutions (via Softclans)</h3><p>.NET services, Docker/Kubernetes, aviation compliance workflows supporting 3 Civil Aviation Authorities.</p></div></div>
@@ -79,7 +79,7 @@ section{margin:5rem 0;scroll-margin-top:5rem}h2{font-family:'Sora',sans-serif;fo
 <div class="card"><h3>Certificate in Software Engineering (DevOps)</h3><p>Moringa School, 2025</p></div>
 <div class="card"><h3>Azure Developer Associate</h3><p>Self-study, in progress</p></div>
 </div></section>
-<section id="contact"><h2>Let's build something</h2><p class="role">Open to lead engineering roles, AI platform work and consulting.</p>
+<section id="contact" style="background:linear-gradient(135deg,var(--bg2),var(--bg3));padding:2rem;border-radius:16px"><h2>Let's build something</h2><p class="role">Open to lead engineering roles, AI platform work and consulting.</p>
 <div><a class="cta" href="mailto:derrickkisio@gmail.com">derrickkisio@gmail.com</a><a class="cta ghost" href="https://github.com/kisio" target="_blank" rel="noopener">GitHub</a><a class="cta ghost" href="https://www.linkedin.com/in/derrick-selempo-kisio" target="_blank" rel="noopener">LinkedIn</a><a class="cta ghost" href="https://kisio.github.io/derrick-portfolio/" target="_blank" rel="noopener">Live Site</a></div>
 <p style="color:var(--muted);font-size:.85rem;margin-top:2rem">+254 714 415 938 · Nairobi, Kenya</p>
 </section>
